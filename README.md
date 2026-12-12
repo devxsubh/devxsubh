@@ -76,31 +76,6 @@ Also love crafting delightful UI/UX experiences and designing creative digital i
 
 ---
 
-## What I'm Working On  
-
-<table width="100%" align="left">
-  <tr>
-    <td width="33%" valign="top">
-      <h4>SaaS Apps</h4>
-      <p>Building high-performance SaaS applications that solve real-world problems.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h4>Agentic AI Systems</h4>
-      <p>Designing sophisticated systems focused on AI reasoning, planning, and executing.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h4>Modular MCP Servers</h4>
-      <p>Implementing smart automation and complex control architectures.</p>
-    </td>
-  </tr>
-</table>
-
-<br>
-<br>
-<br>
-
----
-
 ## Let's Connect  
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-black?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devxsubh/)
