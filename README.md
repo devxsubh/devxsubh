@@ -85,10 +85,4 @@ Also love crafting delightful UI/UX experiences and designing creative digital i
 
 ---
 
-## Visitor Counter  
-
-![Visitor Count](https://komarev.com/ghpvc/?username=subhammahapatra&color=000000&style=for-the-badge)
-
----
-
 > *"Creating with intent. Coding with clarity. Designing with emotion."*
